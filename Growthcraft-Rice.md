@@ -3,11 +3,17 @@ Growthcraft Rice adds rice and sake to the world of Minecraft and recipes that y
 Blocks
 - Rice Paddy
 - Rice Crop
+- Wok
+- Rice Tray
+Not Implemented. The Rice tray will be used for steaming rice and for making Koji. 
 
 Items
 - Rake
 - Rice
 - RiceBall
+- Koji
+Koji is a mold. 
+- Sake Yeast
 
 Fluids
 - Sake (Koji, Sake)
