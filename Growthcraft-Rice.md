@@ -37,8 +37,7 @@ Real Process
 - Pasteurization
 - Aging
 
-Growthcraft Process
-- Ground the rice (Item)
-- Brew Stand Milled Rice (Item) and Water (Fluid) to make Rice Water (Fluid)
-- Fermentation Barrel Rice Water with either Koji (Item) or Sake Yeast (Item) to make Koji Mash (Fluid) or Moto Mash (Fluid)
+Growthcraft Sake Process
+- Using the brew kettle add water and rice then place a lid into the kettle, this will make rice water.
+- Place the rice water back into the kettle and add mushrooms to produce a sake mash.
 - Fermentation Barrel the Mash and add the nether wort, redstone, and/or glowstone.
