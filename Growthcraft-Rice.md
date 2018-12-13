@@ -1,5 +1,20 @@
 Growthcraft Rice adds rice and sake to the world of Minecraft and recipes that you can make using rice. 
 
+
+## Growthcraft Sake Process
+- Using the brew kettle add water and rice then place a lid into the kettle, this will make rice water.
+- Place the rice water back into the kettle and add mushrooms to produce a sake mash.
+- Fermentation Barrel the Mash and add the nether wort, redstone, and/or glowstone.
+
+
+
+
+
+
+
+
+
+
 Blocks
 - Rice Paddy
 - Rice Crop
@@ -37,7 +52,3 @@ Real Process
 - Pasteurization
 - Aging
 
-Growthcraft Sake Process
-- Using the brew kettle add water and rice then place a lid into the kettle, this will make rice water.
-- Place the rice water back into the kettle and add mushrooms to produce a sake mash.
-- Fermentation Barrel the Mash and add the nether wort, redstone, and/or glowstone.
