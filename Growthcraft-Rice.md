@@ -8,13 +8,13 @@ In order to grow rice, you will need to create a rice paddy field and flood it w
 - Place the rice water back into the kettle and add mushrooms to produce a sake mash.
 - Fermentation Barrel the Mash and add the nether wort, redstone, and/or glowstone.
 
-### Tools
-## Cultivator
+## Tools
+### Cultivator
 The cultivator acts the same as an iron hoe with the added benefit of being able to further cultivate the land into a Rice Paddy. 
 
 
 
-
+# Old Docs
 
 
 
