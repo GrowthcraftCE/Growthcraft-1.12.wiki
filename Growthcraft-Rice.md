@@ -6,7 +6,8 @@ In order to grow rice, you will need to create a rice paddy field and flood it w
 ## Growthcraft Sake Process
 - Using the brew kettle add water and rice then place a lid into the kettle, this will make rice water.
 - Place the rice water back into the kettle and add mushrooms to produce a sake mash.
-- Fermentation Barrel the Mash and add the nether wort, redstone, and/or glowstone.
+- Fermentation Barrel the Mash and add the nether wort
+- Now that the sake is fermented add redstone and/or glowstone to give it additional effects.
 
 ## Tools
 ### Cultivator
