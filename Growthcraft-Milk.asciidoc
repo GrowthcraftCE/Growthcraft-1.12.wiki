@@ -1,7 +1,7 @@
 
 
 | Cheese  | Base | Input Items |
-| ------------- | ----- | ------------- |
+| ------- | ---- | ----------- |
 | Cheddar  | saltOre | dyeOrange |
 | Cheddar | saltOre | BLocks.PUMPKIN |
 | Gorgonzola | saltOre | foodFruit |
