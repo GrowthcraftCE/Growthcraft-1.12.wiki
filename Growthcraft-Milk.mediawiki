@@ -3,7 +3,7 @@
 | Cheese  | Base | Input Items |
 | ---- | ---- | ---- |
 | Cheddar  | saltOre | dyeOrange |
-| Cheddar | saltOre | BLocks.PUMPKIN |
+| Cheddar | saltOre | Blocks.PUMPKIN |
 | Gorgonzola | saltOre | foodFruit |
 | Emmentaler | saltOre | cropWheat |
 | Appenzeller | saltOre | wine (1 bucket) |
