@@ -1,7 +1,7 @@
-
+### Cheese Vat Recipes
 
 | Cheese  | Base | Input Items |
-| ------- | ---- | ----------- |
+| ---- | ---- | ---- |
 | Cheddar  | saltOre | dyeOrange |
 | Cheddar | saltOre | BLocks.PUMPKIN |
 | Gorgonzola | saltOre | foodFruit |
@@ -11,5 +11,6 @@
 | Asiago | saltOre (2) | dyeYellow |
 | Parmesan | saltOre | dyeWhite |
 | Monterey | saltOre | dyeRed |
+
 
 
