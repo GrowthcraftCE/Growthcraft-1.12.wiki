@@ -1,10 +1,5 @@
 ### Cheese Vat Recipes
 
-| | S | |
-| --- | --- | --- |
-| P | | P |
-| P | P | P |
-
 | Cheese  | Base | Input Items |
 | ---- | ---- | ---- |
 | Cheddar  | saltOre | dyeOrange |
