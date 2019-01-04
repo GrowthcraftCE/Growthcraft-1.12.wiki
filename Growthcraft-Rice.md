@@ -49,7 +49,7 @@ Basic Sake Brewing
 Advanced Sake Brewing
 =====================
 
-* Fermented Sake can be left in the Fermentation Barrel and additional ingredients added to the input slot to improve the quality and duration of the Resistance buff gained upon consumption.  Each additional ingredient repeats the lengthy fermentation process, so plan accordingly. Please see below for the list of possible combinations:
+Fermented Sake can be left in the Fermentation Barrel and additional ingredients added to the input slot to improve the quality and duration of the Resistance buff gained upon consumption.  Each additional ingredient repeats the lengthy fermentation process, so plan accordingly. Please see below for the list of possible combinations:
 
 | Input | Additive | Result | Modifier |
 | ----- | -------- | ------ | -------- |
