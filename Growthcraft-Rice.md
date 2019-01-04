@@ -49,8 +49,12 @@ Basic Sake Brewing
 Advanced Sake Brewing
 =====================
 
-* Sake Fermented can be left in the Fermentation Barrel and additional ingredients added to the input slot to improve the quality and duration of the Resistance buff gained upon consumption.  Each additional ingredient repeats the lengthy fermentation process, so plan accordingly. Please see below for the list of possible combinations:
+* Fermented Sake can be left in the Fermentation Barrel and additional ingredients added to the input slot to improve the quality and duration of the Resistance buff gained upon consumption.  Each additional ingredient repeats the lengthy fermentation process, so plan accordingly. Please see below for the list of possible combinations:
 
-  Sake Fermented + Glowstone = Sake Mash Potent
+| Input | Additive | Result | Modifier |
+| ----- | -------- | ------ | -------- |
+| Sake Fermented | Glowstone | Sake Potent | Resistance (1 min) |
+
+
   Sake Mash Potent + Redstone  = Sake Potent Extended
   Sake Potent Extended + Redstone = Sake Potent Hyper-Extended
