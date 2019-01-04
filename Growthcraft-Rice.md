@@ -53,8 +53,8 @@ Advanced Sake Brewing
 
 | Input | Additive | Result | Modifier |
 | ----- | -------- | ------ | -------- |
+| Sake Fermented | Redstone | Sake Extended | Tipsy 5% (90 secs), Resistance (3 min) |
+| Sake Extended | Redstone | Sake Hyper-Extended | Tipsy 5% (90 secs), Resistance (8 min) |
 | Sake Fermented | Glowstone | Sake Potent | Tipsy 10% (90 secs), Resistance (1 min) |
 | Sake Potent | Redstone | Sake Potent Extended | Tipsy 10% (90 secs), Resistance (3 min) |
 | Sake Potent Extended | Redstone | Sake Potent Hyper-Extended | Tipsy 10% (90 secs), Resistance (8 min) |
-| Sake Fermented | Redstone | Sake Extended | Tipsy 5% (90 secs), Resistance (3 min) |
-| Sake Extended | Redstone | Sake Hyper-Extended | Tipsy 5% (90 secs), Resistance (8 min) |
