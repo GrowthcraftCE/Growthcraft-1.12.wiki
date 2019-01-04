@@ -8,15 +8,15 @@ Preparation
 
 Before delving into rice cultivation and sake brewing, obtaining a good supply of the following resources is recommended:
 
- -Netherrack
- -Iron
- -Wood (any)
- -Glass
- -Mushrooms (brown or red)
- -Nether Wart
- -Glowstone
- -Redstone
- -Rice
+ -Netherrack  
+ -Iron  
+ -Wood (any)  
+ -Glass  
+ -Mushrooms (brown or red)  
+ -Nether Wart  
+ -Glowstone  
+ -Redstone  
+ -Rice  
 
 Rice Cultivation
 ================
