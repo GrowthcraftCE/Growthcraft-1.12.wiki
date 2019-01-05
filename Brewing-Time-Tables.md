@@ -2,7 +2,7 @@
 
 | Mod | Config | Default | Unit |
 | --- | ------ | ------- | ---- | 
-| Cellar | GrowthcraftCellarConfigfermentTime | 24000 | ticks |
+| Cellar | GrowthcraftCellarConfig.fermentTime | 24000 | ticks |
 | Rice| GrowthcraftRiceConfig.fermentTime | 24000 | ticks | 
 | Rice | GrowthcraftRiceConfig.brewTime | 1 | minutes |
 
