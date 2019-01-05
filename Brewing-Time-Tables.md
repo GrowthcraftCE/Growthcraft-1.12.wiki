@@ -18,8 +18,9 @@
 
 | Input | Additive | Duration | Output |
 | ----- | -------- | ----- | ------ |
-| Young Mead (1000mb) |  Brewer's Yeast (1) | fermentTime | Mead Fermented (1000mb) |
-| Young Mead (1000mb) |  Nether Wart (1) | fermentTime * 0.66 | Mead Fermented (1000mb) |
+| Young Mead (1b) |  Brewer's Yeast (1) | fermentTime | Mead Fermented (1b) |
+| Young Mead (1b) |  Nether Wart (1) | fermentTime * 0.66 | Mead Fermented (1b) |
 | Rice Water (250mb) | Brown Mushroom (1) | 1 minute | Sake Mash (250mb) |
 | Rice Water (250mb) | Red Mushroom (1) | 1 minute | Sake Mash (250mb) |
+| Sake Mash (1b) | Nether Wart (1) | fermentTime * 0.66 | Sake Fermented (1b) |
 
