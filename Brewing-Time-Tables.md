@@ -23,4 +23,12 @@
 | Rice Water (250mb) | Brown Mushroom (1) | 1 minute | Sake Mash (250mb) |
 | Rice Water (250mb) | Red Mushroom (1) | 1 minute | Sake Mash (250mb) |
 | Sake Mash (1b) | Nether Wart (1) | fermentTime * 0.66 | Sake Fermented (1b) |
+| Sake Fermented (1b) | Glowstone Dust (1) | fermentTime  | Sake Potent (1b) |
+| Sake Potent (1b) |  Glowstone Dust (1) | fermentTime  | Sake Potent (1b) |
+| Sake Fermented (1b) | Redstone (1) | fermentTime | Sake Extended (1b) |
+| Sake Extended (1b) | Redstone (1) | fermentTime | Sake Hyper-Extended (1b) |
+| Sake Potent (1b) |  Redstone (1) | fermentTime  | Sake Potent Extended (1b) |
+| Sake Potent Extended (1b) |  Redstone (1) | fermentTime  | Sake Potent Hyper-Extended (1b) |
+
+
 
