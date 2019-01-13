@@ -4,15 +4,13 @@ Growthcraft Apples is a mod which changes how apples are farmed in-game. In addi
 
 ## Farming
 
-The first step in raising apples is by obtaining Apple Cores.
+The first step in growing apples is by obtaining an apple sapling. An apple sapling can be crafted from an apple. Placing an apple in either a crafting table or the player crafting grid will produce an apple sapling. 
 
-Apple Cores can be planted on a valid ground (dirt or grass) and will create an Apple Sapling at that point. The sapling will proceed to function the same way as a normal oak sapling (same requirements, etc.).
-
-After some time, the sapling will grow into an apple tree. The tree looks exactly like a normal oak tree, but will never be a large-branched oak tree. The only difference between the two trees is that the leaves of the apple tree is special. Every leaf block of an apple tree ha a chance to spawn an apple block below it provided that the space below the leaf is air or empty (just like a pumpkin or watermelon stem).
+Place the apple sapling on ground, like you would an oak sapling, and after some time, the sapling will grow into an apple tree. The tree looks exactly like a normal oak tree, but will never be a large-branched oak tree. The only difference between the two trees is that the leaves of the apple tree is special. Every leaf block of an apple tree ha a chance to spawn an apple block below it provided that the space below the leaf is air or empty (just like a pumpkin or watermelon stem).
 
 The apple blocks will then grow into maturity for three visible stages. The first stage is a small green apple. The apple is bigger and is colored orange-green at the second stage. During the last stage, the apple is much bigger and is fully colored red.
 
-Destroying the apple at its first and second stage will yield nothing, therefore wasting the apple. It will drop one apple when destroyed at it's last stage. Once the apple is destroyed (either by harvesting or literally get destroyed), the apple leaf above it is now free again to spawn another apple. Also, there is a chance that the apple will be harvested (destroyed) at the final stage. So be sure to clean the ground of fallen apples!
+Destroying the apple at its first and second stage will yield nothing, therefore wasting the apple. It will drop one apple when destroyed at it's last stage. Once the apple is destroyed (either by harvesting or literally get destroyed), the apple leaf above it is now free again to spawn another apple. 
 
 Only naturally generated apple leaves (through apple saplings) can bear apples. Sheared apple leaves act the same as a sheared oak leaves.
 
