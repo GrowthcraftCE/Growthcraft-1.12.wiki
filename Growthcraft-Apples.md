@@ -1,4 +1,4 @@
-[[images/apples/grc_apples_logo.png|alt=Growthcraft Apples]]
+![](https://github.com/GrowthcraftCE/Growthcraft-1.12/blob/master/src/main/resources/grc_apples_logo.png)
 
 Growthcraft Apples is a mod which changes how apples are farmed in-game. In addition to this, it also adds Apple Ciders as a new product from apples.
 
