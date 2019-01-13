@@ -38,3 +38,8 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 [nether-wart]: images/itempanel_icons_32/nether_wart.png "Nether Wart"
 [origin-yeast]: images/itempanel_icons_32/origin_yeast.png "Origin Yeast"
 [redstone-dust]: images/itempanel_icons_32/redstone.png "Redstone"
+
+## Version History
+### Growthcraft 4 
+* Mature apples no longer automatically drop into the world. 
+* Removed Apple Cores as a source for making Apple Sapling.
