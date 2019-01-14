@@ -93,7 +93,7 @@ There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenz
 ### Ricotta Cheese
 The ricotta cheese process is an abbreviated version of the regular cheese process.
 
-1. Use whey instead of milk.
+1. Use whey instead of milk with one starter culture and activate it with a wooden sword.
 1. Skip the cheese ingredients step and go straight to straining it out with the cheese cloth.
 1. After pressing your drained ricotta curds, you do not age them. Instead, craft it with four wooden bowls to produce four ricotta bowls.
 
