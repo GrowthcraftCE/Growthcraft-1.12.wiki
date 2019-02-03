@@ -1,10 +1,6 @@
 Growthcraft Rice: Cultivation and Brewing Guide
 
-Version: 1.12.2-4.0.4.200
-Last Updated: Dec 2, 2018 on CurseForge
-
-Dependencies
-===========
+### Dependencies
 * Growthcraft Core
 * Growthcraft Cellar
 
