@@ -36,11 +36,11 @@ Beeswax is integral in sealing your cheese to preserve and age it. It is used to
 
 ### Butter
 
-Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/butter_churn.png|alt=Butter Churn]].
+Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn.
 
 ### Calf Stomach
 
-[[images/itempanel_icons_32/stomach.png|alt=Stomach]] Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
+Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
 
 ### Cheesecloth
 
@@ -102,7 +102,7 @@ Cream is used to make butter and ice cream.
 
 ### Kumis
 
-[[images/itempanel_icons_32/kumis_bucket.png|alt=Kumis Bucket]] Kumis is a fermented dairy beverage. It has a low alcohol content, comparable to a lite ale. When using Cow's Milk instead of the traditional mare's milk the recipe caps out around 4.5% ABV. Growthcraft Milk provides five variations of Kumis.
+Kumis is a fermented dairy beverage. It has a low alcohol content, comparable to a lite ale. When using Cow's Milk instead of the traditional mare's milk the recipe caps out around 4.5% ABV. Growthcraft Milk provides five variations of Kumis.
 
 Fermented
 Fermented, Potent
@@ -111,7 +111,7 @@ Hyper-extended, Fermented
 Fermented, Intoxicated
 
 ### Milk
-[[images/itempanel_icons_32/milk.png|alt=Milk]] Milk can be used as a drink, in making cheese, butter, ice cream, and yogurt.
+Milk can be used as a drink, in making cheese, butter, ice cream, and yogurt.
 
 ### Milk Curds
 
@@ -122,16 +122,16 @@ Fermented, Intoxicated
 Skim milk is used as a drink and in making starter culture with the culture jar.
 
 #### Crafting
-[[images/itempanel_icons_32/skim_milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon.
+Skim milk is produced by placing a bucket of Milk into the Pancheon.
 
 #### Usage
-Skim Milk can be placed into a heated culture jar to produce starter cultures ([[images/itempanel_icons_16/starter_culture.png|alt=Starter Culture]]) for making cheese.
+Skim Milk can be placed into a heated culture jar to produce starter cultures for making cheese.
 
 Skim Milk can also be placed in bottles for drinking. Drinking Skim Milk removes negative effects (like vanilla Milk) and heals a small amount of hunger and saturation. With fantasy effects enabled, Skim Milk provides a Speed boost.
 
 ### Rennet
 
-[[images/itempanel_icons_32/rennet.png|alt=Rennet]] Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
+Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
 
 ### Saltwater
 
@@ -139,7 +139,7 @@ Saltwater is used in the Brew Kettle to make Salt. You collect saltwater by scoo
 
 ### Vile Milk
 
-[[images/itempanel_icons_32/kumis_bucket_5.png|alt=Vile Milk Bucket]] All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
+All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
 
 ### Whey
 Whey is drinkable and used while making ricotta cheese.
