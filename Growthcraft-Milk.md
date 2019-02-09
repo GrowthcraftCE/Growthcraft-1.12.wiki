@@ -14,23 +14,19 @@ The butter churn is used to make butter. The churn is crafted using one stick (S
 
 The cheese press is created with five Iron Ingots (I), a chest (C), and three wooden planks (P).
 
-|  I  |  I  |  I  |
-| --- | --- | --- |
-|  I  |  C  |  I  |
-|  P  |  P  |  P  |
+![Cheese Press Recipe](https://github.com/GrowthcraftCE/Growthcraft-1.12/wiki/resources/growthcraft_milk/recipe_cheese_press.png)
 
 ### Cheese Vat
 
 The cheese vat is used for making various cheese items. It is crafted by placing a Brew Kettle in a crafting grid.
 
+![Cheese Vat Recipe](https://github.com/GrowthcraftCE/Growthcraft-1.12/wiki/resources/growthcraft_milk/recipe_cheese_vat.png)
+
 ### Pancheon
 
 The pancheon is used to produce Skim Milk and Cream. It is crafted by combining five Clay Balls in a crafting table.
 
-|  C  |     |  C  |
-| --- | --- | --- |
-|  C  |  C  |  C  |
-|     |     |     |
+![Pancheon Recipe](https://github.com/GrowthcraftCE/Growthcraft-1.12/wiki/resources/growthcraft_milk/recipe_pancheon.png)
 
 # Items
 
