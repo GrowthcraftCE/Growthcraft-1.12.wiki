@@ -7,6 +7,7 @@ This module adds a new purpose for Milk. With this mod Milk becomes an actual fl
 ### Butter Churn
 
 The butter churn is used to make butter. The churn is crafted using one stick (S) and five wooden planks (P).
+![Churn Recipe](https://github.com/GrowthcraftCE/Growthcraft-1.12/wiki/resources/growthcraft_milk/recipe_churn.png)
 
 | | S | |
 | --- | --- | --- |
