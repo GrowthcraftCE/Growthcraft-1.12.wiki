@@ -11,6 +11,7 @@
 | Device | Input | Additive | Duration | Output |
 | ------ | ----- | -------- | ----- | ------ |
 | Brew Kettle | Water (1000mb) | Thistle (1) |  60 secs | Rennet (1000mb) |
+| Brew Kettle | Water (1000mb) | Stomach (1) |  60 secs | Rennet (1000mb) |
 | Brew Kettle | Skim Milk (250mb) | Sugar (1) | 60 secs | Pasteurized Milk (250mb) |
 | Brew Kettle (Lid) | Water (250mb) | Rice (1) | brewTime | Rice Water (200mb) |
 
