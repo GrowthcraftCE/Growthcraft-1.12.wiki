@@ -1,5 +1,7 @@
 [[images/bees/grc_bees_logo.png|alt=Growthcraft Bees]]
 
+NEEDS UPDATING FOR GROWTHCRAFT 4
+
 Growthcraft Bees is a mod which adds a new in-game hobby: beekeeping. 
 
 ### Bee Hives
