@@ -1,4 +1,4 @@
-[[images/bees/grc_bees_logo.png|alt=Growthcraft Bees]]
+[[https://github.com/GrowthcraftCE/Growthcraft-1.12/blob/development/src/main/resources/grc_bees_logo.png|alt=Growthcraft Bees]]
 
 NEEDS UPDATING FOR GROWTHCRAFT 4
 
