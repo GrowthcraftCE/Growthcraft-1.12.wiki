@@ -14,7 +14,7 @@ Bee hives produce a buzzing sound when one is nearby. This helps the player in t
 After obtaining bees and honeycombs, it is time to farm them through the Bee Box.
 
 ### Crafting
-craft_beeBox.pngblockBeeBox.png
+
 
 ### Usage and Behavior
 Right-clicking the bee box will bring about its GUI:
