@@ -45,9 +45,11 @@ craft_honeyJar.png
 The Honey (in a jar) can be eaten for 3 x hunger.png.
 
 ### Mead
-itemMead.pngMead is a booze produced from honey.
+Mead is a booze produced from honey.
 
 It restores 3 xhunger.png It also applies Regeneration I for 45 seconds and has a chance to induce/increase Tipsy by of 60%.
+
+Mead is produced by placing honey and yeast into a fermentation barrel. After the fermentation period you will have Mead. At this point you can extend it with redstone or make it more potent with glowstone.
 
 Extended Mead have Regeneration I that lasts for 120.15 seconds. Potent Mead have Regeneration II that lasts for only 22.5 seconds.
 
