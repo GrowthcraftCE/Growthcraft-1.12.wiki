@@ -4,6 +4,8 @@ NEEDS UPDATING FOR GROWTHCRAFT 4
 
 Growthcraft Bees is a mod which adds a new in-game hobby: beekeeping. 
 
+***
+
 ### Bee Hives
 The first step in beekeeping is to acquire two things: the bee and the honeycombs. These two can be dropped by naturally spawned bee hives generated around the world. Bee hives are very rare and spawns mostly in Forests (or any biome that is stated in the config file) because of the abundance of leaf blocks found in there. They can be very hard to find because of their rarity and the size of the biomes.
 
