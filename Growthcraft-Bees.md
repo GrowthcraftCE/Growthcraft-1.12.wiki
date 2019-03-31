@@ -47,13 +47,15 @@ craft_honeyJar.png
 The Honey (in a jar) can be eaten for 3 x hunger.png.
 
 ### Mead
-Mead is a booze produced from honey.
+Mead is a regenerative booze produced from honey. It can be extended and made more potent. 
 
-It restores 3 xhunger.png It also applies Regeneration I for 45 seconds and has a chance to induce/increase Tipsy by of 60%.
+Mead is produced by placing honey and yeast into a fermentation barrel. After the fermentation period you will have Mead Must (non-fermented mead). Add nether wart to the fermentation barrel to make your fermented mead. At this point you have a drinkable mead. Adding redstone and/or glowstone to the barrel will either extend the effects or make it more potent.
 
-Mead is produced by placing honey and yeast into a fermentation barrel. After the fermentation period you will have Mead. At this point you can extend it with redstone or make it more potent with glowstone.
+
 
 Extended Mead have Regeneration I that lasts for 120.15 seconds. Potent Mead have Regeneration II that lasts for only 22.5 seconds.
+
+It restores 3 xhunger.png It also applies Regeneration I for 45 seconds and has a chance to induce/increase Tipsy by of 60%.
 
 ### Production
 Mead is produced by combining honey (in a jar) with a water bucket:
@@ -70,3 +72,16 @@ Bees can be domesticated by creating an apiary out of wood blocks.
 Bees will produce honeycombs, but, first they will fill up the apiary with empty honeycombs before producing honey. Honey can be fermented into mead, or eaten.
 
 Bees will also speed up the growth of nearby flowers.
+
+Advanced Mead Brewing
+=====================
+
+Fermented Mead can be left in the Fermentation Barrel and additional ingredients added to the input slot to improve the quality and duration of the Regeneration buff gained upon consumption.  Each additional ingredient repeats the lengthy fermentation process, so plan accordingly. Please see below for the list of possible combinations:
+
+| Input | Additive | Result | Modifier |
+| ----- | -------- | ------ | -------- |
+| Mead | Redstone | Mead Extended | Tipsy 5% (90 secs), Regeneration (3 min) |
+| Mead Extended | Redstone | Mead Hyper-Extended | Tipsy 5% (90 secs), Regeneration (8 min) |
+| Mead | Glowstone | Mead Potent | Tipsy 10% (90 secs), Regeneration II (3 min) |
+| Mead Potent | Redstone | Mead Potent Extended | Tipsy 10% (90 secs), Regeneration (3 min) |
+| Mead Potent Extended | Redstone | Mead Potent Hyper-Extended | Tipsy 10% (90 secs), Regeneration (8 min) |
