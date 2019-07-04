@@ -22,6 +22,11 @@ Tipsy IV is the max level for Tipsy and will not raise up anymore.
 blockFruitPress.png
 Fruit Press is a utility block which is a part in the brewing process. It is used to extract juices from fruits.
 
+| Plank Wood    | Piston| Plank Wood                             |
+| ------------------ | -------------- | -------------------------------------- |
+| Iron Ingot     | Iron Ingot   |                Iron Ingot                        |
+| Plank Wood   | Plank Wood  |          Plank Wood                              |
+
 ## Crafting
 craft_fruitPress.png
 
