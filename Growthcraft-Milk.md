@@ -162,7 +162,7 @@ Thistle: An alternative way to produce rennet, can be found at Extreme Hills bio
 ## Ice Cream:
 
 * **Plain Ice Cream**
-	* Cream Bucket
+	* Cream Bottle
 	* Milk Bucket
 	* Sugar
 	* Bowl
