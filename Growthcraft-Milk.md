@@ -179,6 +179,33 @@ Thistle: An alternative way to produce rennet, can be found at Extreme Hills bio
 	* Same as Ice Cream
 	* Melon (Ore: foodMelon)
 
+## Yogurt:
+
+* **Plain Yogurt**
+	* Milk Bucket
+	* Starter Culture
+	* Bowl
+
+* **Chocolate**:
+	* Same as Yogurt
+	* Cocoa Beans
+
+* **Grape**:
+	* Same as Yogurt
+	* Grapes (Ore: foodGrapes)
+
+* **Apple**:
+	* Same as Yogurt
+	* Grapes (Ore: foodApple)
+
+* **Honey**:
+	* Same as Yogurt
+	* Honey Drop (Ore: honeyDrop)
+
+* **Watermelon**:
+	* Same as Yogurt
+	* Melon (Ore: foodMelon)
+
 
 * **foodApple items from Growthcraft**:
 	* Apple
@@ -194,7 +221,6 @@ Thistle: An alternative way to produce rennet, can be found at Extreme Hills bio
 	* Apple
 	* Grapes
 	* Melon
-
 ### Cheese Vat Recipes
 
 | Cheese  | Base | Input Items |
