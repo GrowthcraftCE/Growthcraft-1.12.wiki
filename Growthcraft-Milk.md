@@ -111,7 +111,7 @@ Hyper-extended, Fermented
 Fermented, Intoxicated
 
 ### Milk
-Milk can be used as a drink, in making cheese, butter, ice cream, and yogurt.
+Milk can be used as a drink, in making cheese, butter, ice cream, yogurt, and kumis.
 
 ### Milk Curds
 
@@ -132,14 +132,6 @@ Skim Milk can also be placed in bottles for drinking. Drinking Skim Milk removes
 ### Rennet
 
 Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
-
-### Saltwater
-
-Saltwater is used in the Brew Kettle to make Salt. You collect saltwater by scooping up the water in an Ocean Biome with a bottle or bucket. The buckets/bottles of Salt Water can also be used in a furnace to produce a Salt Bucket/Bottle, which can be the salt itself.
-
-### Vile Milk
-
-All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
 
 ### Whey
 Whey is drinkable and used while making ricotta cheese.
