@@ -127,7 +127,7 @@ Skim Milk can also be placed in bottles for drinking. Drinking Skim Milk removes
 
 ### Pasteurized Milk
 
-Skim milk and sugar in the brew kettle. Another drink.
+Skim milk and sugar in the brew kettle.
 
 ### Milk Curds
 
