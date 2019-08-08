@@ -240,7 +240,7 @@ Thistle: An alternative way to produce rennet, can be found at Extreme Hills bio
 | Parmesan | saltOre | dyeWhite | N/A |
 | Monterey | saltOre | dyeRed | black |
 | Provolone | saltOre | dyeYellow | white |
-| Gouda | saltOre | dyeGray | N/A |
+| Gouda | saltOre | dyeGray | yellow |
 | Casu Marzu | saltOre | Rotten Flesh | N/A |
 
 
