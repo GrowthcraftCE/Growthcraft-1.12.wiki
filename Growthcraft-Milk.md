@@ -113,10 +113,6 @@ Fermented, Intoxicated
 ### Milk
 Milk can be used as a drink, in making cheese, butter, ice cream, yogurt, and kumis.
 
-### Milk Curds
-
-### Pasteurized Milk
-
 ### Skim Milk
 
 Skim milk is used as a drink and in making starter culture with the culture jar.
@@ -128,6 +124,15 @@ Skim milk is produced by placing a bucket of Milk into the Pancheon.
 Skim Milk can be placed into a heated culture jar to produce starter cultures for making cheese.
 
 Skim Milk can also be placed in bottles for drinking. Drinking Skim Milk removes negative effects (like vanilla Milk) and heals a small amount of hunger and saturation. With fantasy effects enabled, Skim Milk provides a Speed boost.
+
+### Pasteurized Milk
+
+Skim milk and sugar in the brew kettle. Another drink.
+
+### Milk Curds
+
+Five buckets of milk + a bottle of rennet + a starter culture in cheese vat, right click with a sword, and wait.
+Base for cheese.
 
 ### Rennet
 
