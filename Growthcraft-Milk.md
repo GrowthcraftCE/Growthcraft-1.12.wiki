@@ -228,20 +228,20 @@ Thistle: An alternative way to produce rennet, can be found at Extreme Hills bio
 	* Melon
 ### Cheese Vat Recipes
 
-| Cheese  | Base | Input Items |
-| ---- | ---- | ---- |
-| Cheddar  | saltOre | dyeOrange |
-| Cheddar | saltOre | Blocks.PUMPKIN |
-| Gorgonzola | saltOre | foodFruit |
-| Emmentaler | saltOre | cropWheat |
-| Appenzeller | saltOre | wine (1 bucket) |
-| Appenzeller | saltOre | cider (1 bucket) |
-| Asiago | saltOre (2) | dyeYellow |
-| Parmesan | saltOre | dyeWhite |
-| Monterey | saltOre | dyeRed |
-| Provolone | saltOre | dyeYellow |
-| Gouda | saltOre | dyeGray |
-| Casu Marzu | saltOre | listAllFruit + Rotten Flesh |
+| Cheese  | Base | Input Items | Wax |
+| ---- | ---- | ---- | ---- |
+| Cheddar  | saltOre | dyeOrange | red |
+| Cheddar | saltOre | Blocks.PUMPKIN | red |
+| Gorgonzola | saltOre | foodFruit | N/A |
+| Emmentaler | saltOre | cropWheat | N/A |
+| Appenzeller | saltOre | wine (1 bucket) | N/A |
+| Appenzeller | saltOre | cider (1 bucket) | N/A |
+| Asiago | saltOre (2) | dyeYellow | N/A |
+| Parmesan | saltOre | dyeWhite | N/A |
+| Monterey | saltOre | dyeRed | black |
+| Provolone | saltOre | dyeYellow | white |
+| Gouda | saltOre | dyeGray | N/A |
+| Casu Marzu | saltOre | Rotten Flesh | N/A |
 
 
 
