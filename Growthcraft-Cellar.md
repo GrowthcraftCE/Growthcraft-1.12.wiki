@@ -25,6 +25,7 @@ Fruit Press is a utility block which is a part in the brewing process. It is use
 | Plank Wood    | Piston| Plank Wood                             |
 |---|---|---|
 | Iron Ingot     | Iron Ingot   |                Iron Ingot                        |
+|---|---|---|
 | Plank Wood   | Plank Wood  |          Plank Wood                              |
 
 ## Crafting
