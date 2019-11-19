@@ -23,7 +23,7 @@ blockFruitPress.png
 Fruit Press is a utility block which is a part in the brewing process. It is used to extract juices from fruits.
 
 ## Crafting
-|||
+|a|a|a|
 |---|---|---|
 | Plank Wood    | Piston| Plank Wood                             |
 | Iron Ingot     | Iron Ingot   |                Iron Ingot                        |
