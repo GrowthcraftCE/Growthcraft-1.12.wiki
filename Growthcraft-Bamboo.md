@@ -1,4 +1,4 @@
-[[images/bamboo/grc_bamboo_logo.png|alt=Growthcraft Bamboo]]
+![Growthcraft Bamboo](images/bamboo/grc_bamboo_logo.png)
 
 Growthcraft Bamboo is a mod which adds a new plant to the game: bamboos, which focuses on construction rather food. 
 
