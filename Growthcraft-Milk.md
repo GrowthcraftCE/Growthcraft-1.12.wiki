@@ -75,6 +75,23 @@ There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenz
 > 14. After about 2 minutes or so the curds will be done, you can unpress the cheese press and right click with your hand to have unaged cheese block  
 > 15. Place unaged cheese block on the ground, after about 2 minutes will change texture and be ready (unless its Cheddar or Monterey, in that case you have to wax the cheese after placing it on the ground)
 
+### Cheese Vat Recipes
+
+| Cheese  | Base | Input Items | Wax |
+| ---- | ---- | ---- | ---- |
+| Cheddar  | saltOre | dyeOrange | red |
+| Cheddar | saltOre | Blocks.PUMPKIN | red |
+| Gorgonzola | saltOre | foodFruit | N/A |
+| Emmentaler | saltOre | cropWheat | N/A |
+| Appenzeller | saltOre | wine (1 bucket) | N/A |
+| Appenzeller | saltOre | cider (1 bucket) | N/A |
+| Asiago | saltOre (2) | dyeYellow | N/A |
+| Parmesan | saltOre | dyeWhite | N/A |
+| Monterey | saltOre | dyeRed | black |
+| Provolone | saltOre | dyeYellow | white |
+| Gouda | saltOre | dyeGray | yellow |
+| Casu Marzu | saltOre | Rotten Flesh | N/A |
+
 ### Ricotta Cheese
 The ricotta cheese process is an abbreviated version of the regular cheese process.
 
@@ -92,15 +109,6 @@ Butter milk is a new drink.
 
 Cream is used to make butter and ice cream.
 
-### Kumis
-
-Kumis is a fermented dairy beverage. It has a low alcohol content, comparable to a lite ale. When using Cow's Milk instead of the traditional mare's milk the recipe caps out around 4.5% ABV. Growthcraft Milk provides five variations of Kumis.
-
-Fermented
-Fermented, Potent
-Extended, Fermented
-Hyper-extended, Fermented
-Fermented, Intoxicated
 
 ### Milk
 Milk can be used as a drink, in making cheese, butter, ice cream, yogurt, and kumis.
@@ -132,10 +140,6 @@ Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
 
 ### Whey
 Whey is drinkable and used while making ricotta cheese.
-
-
-## Butter Churn
-A device used for the creation of butter.
 
 ## Cheese
 Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
@@ -218,22 +222,15 @@ Thistle: An alternative way to produce rennet, can be found at Extreme Hills bio
 	* Apple
 	* Grapes
 	* Melon
-### Cheese Vat Recipes
 
-| Cheese  | Base | Input Items | Wax |
-| ---- | ---- | ---- | ---- |
-| Cheddar  | saltOre | dyeOrange | red |
-| Cheddar | saltOre | Blocks.PUMPKIN | red |
-| Gorgonzola | saltOre | foodFruit | N/A |
-| Emmentaler | saltOre | cropWheat | N/A |
-| Appenzeller | saltOre | wine (1 bucket) | N/A |
-| Appenzeller | saltOre | cider (1 bucket) | N/A |
-| Asiago | saltOre (2) | dyeYellow | N/A |
-| Parmesan | saltOre | dyeWhite | N/A |
-| Monterey | saltOre | dyeRed | black |
-| Provolone | saltOre | dyeYellow | white |
-| Gouda | saltOre | dyeGray | yellow |
-| Casu Marzu | saltOre | Rotten Flesh | N/A |
+### Kumis
 
+Kumis is a fermented dairy beverage. It has a low alcohol content, comparable to a lite ale. When using Cow's Milk instead of the traditional mare's milk the recipe caps out around 4.5% ABV. Growthcraft Milk provides five variations of Kumis.
+
+Fermented
+Fermented, Potent
+Extended, Fermented
+Hyper-extended, Fermented
+Fermented, Intoxicated
 
 
