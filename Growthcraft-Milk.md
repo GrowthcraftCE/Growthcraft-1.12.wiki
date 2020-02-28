@@ -46,10 +46,6 @@ Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
 
 Cheesecloth is used to strain whey from curds during the cheese making process and it is needed when producing an unaged cheese wheel.
 
-### Ice Cream
-
-Ice cream is an edible item that comes in lots of variants.
-
 ### Starter Culture
 
 Starter culture is integral to the cheese making process. It is crafted by placing skim milk in a heated culture jar.
@@ -57,10 +53,6 @@ Starter culture is integral to the cheese making process. It is crafted by placi
 ### Thistle
 
 Thistle is a flower that spreads like a mushroom. It spawns naturally on grass blocks in the extreme hills (and variants) biome. It is harvested using your hands. The thistle can be used as an alternative to calf stomach for making Rennet.
-
-### Yogurt
-
-Yogurt is an edible item.
 
 ## Cheese
 
@@ -81,7 +73,7 @@ There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenz
 > 12. Player right clicks curds when done draining and should pop off  
 > 13. Player places drained curds into cheese press and presses down  
 > 14. After about 2 minutes or so the curds will be done, you can unpress the cheese press and right click with your hand to have unaged cheese block  
-> 15. Place unaged cheese block on ground, after about 2 minutes will change texture and be ready (unless its Cheddar or Monterey, in that case you have to wax the cheese after placing it on the ground)
+> 15. Place unaged cheese block on the ground, after about 2 minutes will change texture and be ready (unless its Cheddar or Monterey, in that case you have to wax the cheese after placing it on the ground)
 
 ### Ricotta Cheese
 The ricotta cheese process is an abbreviated version of the regular cheese process.
