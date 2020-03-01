@@ -6,7 +6,7 @@ This module adds a new purpose for Milk. With this mod Milk becomes an actual fl
 
 ### Butter Churn
 
-The butter churn is used to make butter. The churn is crafted using one stick (S) and five wooden planks (P).
+The butter churn is used to make butter and butter milk. The churn is crafted using one stick (S) and five wooden planks (P).
 
 ![Churn Recipe](https://github.com/GrowthcraftCE/Growthcraft-1.12/wiki/resources/growthcraft_milk/recipe_churn.png)
 
@@ -44,7 +44,7 @@ Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
 
 ### Cheesecloth
 
-Cheesecloth is used to extract cheese curds from the Vat and strain whey from curds.
+Cheesecloth is used to extract cheese curds from the Vat and strain whey from curds by hanging it on the ceiling..
 
 ### Starter Culture
 
@@ -56,24 +56,25 @@ Thistle is a flower that spreads like a mushroom. It spawns naturally on grass b
 
 ## Cheese
 
-There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenzeller, Asiago, Parmasan, Monterey, and Ricotta. Cheese is made by placing Milk, Starter Culture, Rennet into the Cheese Vat to produce Cheese Curds. You can then take these curds to make a cheese variant. For more information you can follow our [detailed walkthrough](Growthcraft Milk Cheese Production) or the abreviated steps below.
+Cheese is made by placing Milk, Starter Culture, Rennet into the Cheese Vat to produce Cheese Curds. You can then add additional ingredients to these curds to make a cheese variant. For more information, you can follow the abbreviated steps below.
 
 > Killerjdog51  
 > 1. Player places Vat over heat source  
 > 2. Player fills Vat with 5 buckets of Milk  
 > 3. Player places 1 starter culture into Vat  
 > 4. Player places 1 bottle of Rennet into Vat (You could use a bucket but then you'd waste like 666 milibuckets)  
-> 5. Player right clicks Vat with sword (This is either to break up the curds or to stir it, not sure which but its required)  
+> 5. Player right clicks Vat with sword to stir the mixture and start the process
 > 6. Wait for liquid in Vat to turn green, this is Whey fluid  
 > 7. Player extracts Whey fluid from Vat with bucket (You could use bottles but that will leave 1 milibucket of whey left, & visually not good)  
-> 8. Player inserts cheese ingredients into Vat. (for Cheddar just put in a salt and orange dye)  
-> 9. Player waits for Vat to change color again (in this case with Cheddar it will turn an orange-ish yellow color)  
+> 8. Player inserts cheese ingredients into Vat (Refer to the chart below) 
+> 9. Player waits for Vat to change color again. (in this case with Cheddar it will turn an orange-ish yellow color)  
 > 10. Player right clicks Vat with Cheese Cloth to extract Cheese Curds (this should completely drain the vat, unless you used bottles for whey, uh oh)  
 > 11. Player hangs Cheese curds under block (this will drain the curds)  
 > 12. Player right clicks curds when done draining and should pop off  
-> 13. Player places drained curds into cheese press and presses down  
+> 13. Player places drained curds into cheese press and press down  
 > 14. After about 2 minutes or so the curds will be done, you can unpress the cheese press and right click with your hand to have unaged cheese block  
-> 15. Place unaged cheese block on the ground, after about 2 minutes will change texture and be ready (unless its Cheddar or Monterey, in that case you have to wax the cheese after placing it on the ground)
+> 15. Place unaged cheese block on the ground (some of them should be waxed. after about 2 minutes will change texture and be ready
+> 16. Cut the cheese block with the cheese knife to turn them into slices, which can then be used in crafting or consumption. 
 
 ### Cheese Vat Recipes
 
@@ -101,16 +102,8 @@ The ricotta cheese process is an abbreviated version of the regular cheese proce
 
 ## Fluids
 
-### Butter Milk
-
-Butter milk is a new drink.
-
-### Cream
-
-Cream is used to make butter and ice cream.
-
-
 ### Milk
+
 Milk can be used as a drink, in making cheese, butter, ice cream, yogurt, and kumis.
 
 ### Skim Milk
@@ -125,32 +118,30 @@ Skim Milk can be placed into a heated culture jar to produce starter cultures fo
 
 Skim Milk can also be placed in bottles for drinking. Drinking Skim Milk removes negative effects (like vanilla Milk) and heals a small amount of hunger and saturation. With fantasy effects enabled, Skim Milk provides a Speed boost.
 
+### Cream
+
+Cream is used to make butter and ice cream.
+
+### Butter Milk
+
+Butter milk is a new drink,  a byproduct when making butter. Extract 2 bottles of butter milk after making butter.
+
 ### Pasteurized Milk
 
 Skim milk and sugar in the brew kettle.
+
+### Rennet
+
+Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
 
 ### Milk Curds
 
 Five buckets of milk + a bottle of rennet + a starter culture in cheese vat, right click with a sword, and wait.
 Base for cheese.
 
-### Rennet
-
-Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
-
 ### Whey
 Whey is drinkable and used while making ricotta cheese.
 
-## Cheese
-Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
-
-Cheese vat: A device, used for the creation of cheese.
-
-Starter Culture: Various bacteria used to start the fermentation of cheese. They can be created by putting milk in a fermentation jar.
-
-Rennet: Various enzymes found in the stomachs of certain animals, it is obtained by killing cows and boiling their stomachs, or boiling thistle.
-
-Thistle: An alternative way to produce rennet, can be found at Extreme Hills biomes (and its modded variants) and is used just like the stomachs at rennet process.
 
 ## Ice Cream:
 
