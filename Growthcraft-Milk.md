@@ -32,11 +32,11 @@ The pancheon is used to produce Skim Milk and Cream. It is crafted by combining 
 
 ### Beeswax
 
-Beeswax is integral in sealing your cheese to preserve and age it. It is used to coat unaged Cheddar and Monterey cheese and comes in three different variants: Plain, Red, and Black.
+Beeswax is integral in sealing your cheese to preserve and age it. It is used to coat unaged cheese and comes in 16 different variants. However, only 4 get used. 
 
 ### Butter
 
-Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn.
+Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Cream into a Butter Churn.
 
 ### Calf Stomach
 
@@ -44,7 +44,7 @@ Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
 
 ### Cheesecloth
 
-Cheesecloth is used to strain whey from curds during the cheese making process and it is needed when producing an unaged cheese wheel.
+Cheesecloth is used to extract cheese curds from the Vat and strain whey from curds.
 
 ### Starter Culture
 
