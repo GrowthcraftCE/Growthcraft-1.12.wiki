@@ -57,11 +57,6 @@ Extended Mead have Regeneration I that lasts for 120.15 seconds. Potent Mead hav
 
 It restores 3 xhunger.png It also applies Regeneration I for 45 seconds and has a chance to induce/increase Tipsy by of 60%.
 
-### Production
-Mead is produced by combining honey (in a jar) with a water bucket:
-
-craft_bucketOfMead.png
-(Shapeless)
 
 # Obtaining bees
 Bees can be found on trees, in the form of hives. Breaking the hive will drop some empty honeycombs, plus some bees.
