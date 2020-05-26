@@ -126,7 +126,7 @@ Cream is used to make butter and ice cream.
 
 Butter milk is a new drink,  a byproduct when making butter. Extract 2 bottles of butter milk after making butter.
 
-### Pasteurized Milk
+### Condensed Milk
 
 Skim milk and sugar in the brew kettle.
 
