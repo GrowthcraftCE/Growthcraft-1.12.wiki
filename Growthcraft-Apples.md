@@ -6,7 +6,7 @@ Growthcraft Apples is a mod which changes how apples are farmed in-game. In addi
 
 The first step in growing apples is by obtaining an apple sapling. An apple sapling can be crafted from an apple. Placing an apple in either a crafting table or the player crafting grid will produce an apple sapling. 
 
-Place the apple sapling on ground, like you would an oak sapling, and after some time, the sapling will grow into an apple tree. The tree looks exactly like a normal oak tree, but will never be a large-branched oak tree. The only difference between the two trees is that the leaves of the apple tree is special. Every leaf block of an apple tree ha a chance to spawn an apple block below it provided that the space below the leaf is air or empty (just like a pumpkin or watermelon stem).
+Place the apple sapling on ground, like you would an oak sapling, and after some time, the sapling will grow into an apple tree. The tree looks exactly like a normal oak tree, but will never be a large-branched oak tree. The only difference between the two trees is that the leaves of the apple tree is special. Every leaf block of an apple tree has a chance to spawn an apple block below it provided that the space below the leaf is air or empty (just like a pumpkin or watermelon stem).
 
 The apple blocks will then grow into maturity for three visible stages. The first stage is a small green apple. The apple is bigger and is colored orange-green at the second stage. During the last stage, the apple is much bigger and is fully colored red.
 
