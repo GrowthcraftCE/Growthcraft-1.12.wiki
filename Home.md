@@ -12,7 +12,7 @@ The original forum post can be found on the [Minecraft Forums mod page](http://w
 
 ## Wiki
 
-We are using the [Gamepedia FTB Wiki](http://ftb.gamepedia.com/GrowthCraft) for publishing how the plugins work and tutorials.
+We are using the [Official Feed The Beast Wiki](http://ftb.fandom.com/GrowthCraft) for publishing how the plugins work and tutorials.
 For technical details please read our [Github Wiki](https://github.com/GrowthcraftCE/Growthcraft-1.11/wiki).
 
 ## Contributing
